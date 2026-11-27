@@ -16,14 +16,14 @@ const CONFIG = {
   // Configura aqui hasta que fecha se puede editar cada hoja.
   // Formato: YYYY-MM-DD
   editDeadlines: {
-    ENERO_2026: "2026-07-31",
-    FEBRERO_2026: "2026-07-31",
-    MARZO_2026: "2026-07-31",
-    ABRIL_2026: "2026-07-31",
-    MAYO_2026: "2026-10-30",
-    JUNIO_2026: "2026-10-30",
-    JULIO_2026: "2026-11-15",
-    AGOSTO_2026: "2026-12-15",
+    ENERO_2026: "2026-12-20",
+    FEBRERO_2026: "2026-12-20",
+    MARZO_2026: "2026-12-20",
+    ABRIL_2026: "2026-12-20",
+    MAYO_2026: "2026-12-20",
+    JUNIO_2026: "2026-12-20",
+    JULIO_2026: "2026-12-20",
+    AGOSTO_2026: "2026-12-20",
     SEPTIEMBRE_2026: "2026-10-15",
     OCTUBRE_2026: "2026-11-15",
     NOVIEMBRE_2026: "2026-12-15",
